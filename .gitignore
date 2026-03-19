@@ -1,28 +1,62 @@
-# Virtual environment
-venv/
+# ================================
+# ENV & SECRETS
+# ================================
 .env
+*.env
 
-# Python
+# ================================
+# VIRTUAL ENVIRONMENTS
+# ================================
+venv/
+.venv/
+env/
+
+# ================================
+# PYTHON
+# ================================
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
 
-# Jupyter
+# ================================
+# JUPYTER
+# ================================
 .ipynb_checkpoints/
 
-# Data (ignore all but keep folder)
+# ================================
+# DATA (IMPORTANT)
+# ================================
 data/*
 !data/.keep
 
-# Large files
-*.parquet
+# Large data formats
 *.csv
+*.parquet
+*.feather
+*.h5
+*.pkl
 
-# IDE
+# ================================
+# MODEL ARTIFACTS
+# ================================
+*.model
+*.joblib
+*.pickle
+
+# ================================
+# LOGS
+# ================================
+*.log
+
+# ================================
+# IDE / EDITOR
+# ================================
 .vscode/
+.idea/
 
-# OS
+# ================================
+# OS FILES
+# ================================
 .DS_Store
 Thumbs.db
-
-# Logs
-*.log
