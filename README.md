@@ -62,3 +62,6 @@ QuickSight (visualization)
 🔹 Key Insight
 
 Bias in machine learning systems originates from data and must be addressed at the training level.
+
+LINK TO PRESENTATION IS HERE!
+https://www.canva.com/design/DAHEYl31jN8/9bOkrf4hnlbRxWtTuswJbQ/edit?utm_content=DAHEYl31jN8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
